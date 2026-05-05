@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Call Assist — Dossier projet</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',-apple-system,sans-serif;background:#F4F1EC;color:#1A1F2E;padding:48px 24px;line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto}
+  .hdr{border-bottom:3px solid #1A1F2E;padding-bottom:24px;margin-bottom:32px;display:flex;justify-content:space-between;align-items:flex-end}
+  h1{font-size:32px;letter-spacing:-0.5px;font-weight:700}
+  .sub{color:#5B6478;font-size:14px;margin-top:6px}
+  .meta{font-family:'JetBrains Mono',monospace;font-size:11px;color:#5B6478;text-align:right;letter-spacing:1px}
+  .meta b{color:#1A1F2E;display:block;margin-bottom:4px}
+  h2{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#5B6478;margin:36px 0 14px;font-family:'JetBrains Mono',monospace}
+  .files{display:grid;gap:12px}
+  .file{background:white;border:1px solid #E1DBD0;border-radius:12px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:inherit;transition:all 0.2s}
+  .file:hover{border-color:#1A1F2E;transform:translateX(4px)}
+  .file .info h3{font-size:15px;font-weight:600;margin-bottom:4px}
+  .file .info p{font-size:13px;color:#5B6478}
+  .file .badge{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;background:#1A1F2E;color:white;padding:6px 10px;border-radius:6px}
+  .file .badge.xlsx{background:#1F6F4F}
+  .file .badge.html{background:#7B2D26}
+  .file .badge.zip{background:#B8860B}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+  .card{background:white;border:1px solid #E1DBD0;border-radius:12px;padding:18px}
+  .card .l{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#5B6478;font-family:'JetBrains Mono',monospace;margin-bottom:6px}
+  .card .v{font-size:18px;font-weight:600}
+  .note{background:#FEFCF8;border:1px dashed #C9BFA8;border-left:3px solid #B8860B;padding:16px 20px;border-radius:0 8px 8px 0;font-size:13px;margin-top:24px}
+  .footer{margin-top:48px;padding-top:20px;border-top:1px solid #E1DBD0;font-size:11px;color:#5B6478;font-family:'JetBrains Mono',monospace;text-align:center;letter-spacing:0.5px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<div class="hdr">
+  <div>
+    <h1>CALL ASSIST</h1>
+    <div class="sub">Pilotage financier startup · Dossier projet pour Antigravity</div>
+  </div>
+  <div class="meta">
+    <b>v1.0 · Mai 2026</b>
+    SaaS IA vocale restaurants
+  </div>
+</div>
+
+<h2>Le projet en chiffres</h2>
+<div class="grid">
+  <div class="card"><div class="l">Marché cible</div><div class="v">PME restauration FR</div></div>
+  <div class="card"><div class="l">Pricing entrée</div><div class="v">89 € / mois</div></div>
+  <div class="card"><div class="l">Apport initial</div><div class="v">42 000 €</div></div>
+  <div class="card"><div class="l">Horizon plan</div><div class="v">3 ans (Y1→Y3)</div></div>
+</div>
+
+<h2>Fichiers du dossier</h2>
+<div class="files">
+
+  <a class="file" href="Call_Assist_PL_Dashboard.xlsx" download>
+    <div class="info">
+      <h3>Modèle financier complet</h3>
+      <p>9 onglets · Hypothèses, P&L 3 ans, Budget vs Actual, Variance, Dashboard, Cash & Runway</p>
+    </div>
+    <div class="badge xlsx">XLSX</div>
+  </a>
+
+  <a class="file" href="Dashboard_standalone.html" target="_blank">
+    <div class="info">
+      <h3>Dashboard interactif (offline)</h3>
+      <p>Cockpit web autonome · Fonctionne sans connexion · Animations live, KPIs, variance</p>
+    </div>
+    <div class="badge html">HTML</div>
+  </a>
+
+  <a class="file" href="Dashboard.html" target="_blank">
+    <div class="info">
+      <h3>Dashboard interactif (source)</h3>
+      <p>Version éditable · Mêmes données, polices via Google Fonts (online)</p>
+    </div>
+    <div class="badge html">HTML</div>
+  </a>
+
+  <a class="file" href="README.md" target="_blank">
+    <div class="info">
+      <h3>README · Documentation projet</h3>
+      <p>Hypothèses, mode d'emploi, méthodologie variance, méthodes de calcul</p>
+    </div>
+    <div class="badge">MD</div>
+  </a>
+
+</div>
+
+<h2>Conformité aux consignes du cours</h2>
+<div class="grid">
+  <div class="card"><div class="l">Séance 7 · Variance</div><div class="v">✓ Vol / Prix / Mix</div></div>
+  <div class="card"><div class="l">Séance 7 · Seuil alerte</div><div class="v">✓ ±2,5%</div></div>
+  <div class="card"><div class="l">Séance 8 · Dashboard</div><div class="v">✓ Feux tricolores</div></div>
+  <div class="card"><div class="l">Plan financier</div><div class="v">✓ 3 ans, mensuel Y1</div></div>
+</div>
+
+<div class="note">
+  <b>Mode d'emploi rapide :</b> ouvrir le <code>.xlsx</code> → onglet <i>Hypothèses</i> → modifier les cellules bleues. Tout se recalcule. Pour la présentation orale : ouvrir <code>Dashboard_standalone.html</code> en plein écran.
+</div>
+
+<div class="footer">
+  CALL ASSIST · STARTUP BUSINESS PLAN & FINANCIAL STEERING · B1 — SEMESTER 2
+</div>
+
+</div>
+</body>
+</html>

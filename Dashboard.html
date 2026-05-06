@@ -227,7 +227,7 @@
     </div>
     <div class="controls">
       <div class="seg" id="periodSeg">
-        <button data-period="m6" class="active">M1 → M6</button>
+        <button data-period="m6" class="active">M1 → M12</button>
         <button data-period="ytd">Year-to-date</button>
         <button data-period="fcst">Forecast Y1</button>
       </div>
@@ -286,20 +286,20 @@
       <div class="variance">
         <div class="var-card" style="--c:var(--red)">
           <div class="var-label">Effet Volume</div>
-          <div class="var-val" style="color:var(--red)">−3 179 €</div>
-          <div class="var-bar"><div class="var-bar-fill" style="width:92%"></div></div>
+          <div class="var-val" style="color:var(--red)">−1 058 €</div>
+          <div class="var-bar"><div class="var-bar-fill" style="width:87%"></div></div>
           <div class="var-note">Ramp-up commercial trop lent</div>
         </div>
         <div class="var-card" style="--c:var(--amber)">
           <div class="var-label">Effet Prix</div>
-          <div class="var-val" style="color:var(--amber)">−200 €</div>
-          <div class="var-bar"><div class="var-bar-fill" style="width:6%"></div></div>
-          <div class="var-note">Promo Solo lancement (-10%)</div>
+          <div class="var-val" style="color:var(--amber)">0 €</div>
+          <div class="var-bar"><div class="var-bar-fill" style="width:0%"></div></div>
+          <div class="var-note">Pas d'escompte ce mois</div>
         </div>
         <div class="var-card" style="--c:var(--violet)">
           <div class="var-label">Effet Mix</div>
-          <div class="var-val" style="color:var(--violet)">−65 €</div>
-          <div class="var-bar"><div class="var-bar-fill" style="width:2%"></div></div>
+          <div class="var-val" style="color:var(--violet)">−150 €</div>
+          <div class="var-bar"><div class="var-bar-fill" style="width:13%"></div></div>
           <div class="var-note">Sur-pondération Solo</div>
         </div>
       </div>
@@ -327,10 +327,10 @@
           <div class="gauge-center"><div class="v" id="runwayV">13.5</div><div class="l">mois runway</div></div>
         </div>
         <div class="cash-stats">
-          <div class="cash-row"><span class="l">Cash actuel</span><span class="v">29 100 €</span></div>
-          <div class="cash-row"><span class="l">Burn mensuel</span><span class="v" style="color:var(--red)">−2 150 €</span></div>
-          <div class="cash-row"><span class="l">vs Budget</span><span class="v" style="color:var(--red)">−3 420 €</span></div>
-          <div class="cash-row"><span class="l">Capital initial</span><span class="v">42 000 €</span></div>
+          <div class="cash-row"><span class="l">Cash actuel</span><span class="v">40 600 €</span></div>
+          <div class="cash-row"><span class="l">Burn mensuel</span><span class="v" style="color:var(--red)">−500 €</span></div>
+          <div class="cash-row"><span class="l">vs Budget</span><span class="v" style="color:var(--red)">−500 €</span></div>
+          <div class="cash-row"><span class="l">Capital initial</span><span class="v">50 000 €</span></div>
         </div>
       </div>
 
@@ -350,7 +350,7 @@
         <div class="reco-tag">Priorité haute</div>
       </div>
       <div class="reco-title">Accélérer l'acquisition</div>
-      <div class="reco-text">Volumes M4-M6 sous le budget. Intensifier le démarchage terrain et tester un nouveau canal (LinkedIn Outbound).</div>
+      <div class="reco-text">Volumes H2 sous le budget. Intensifier le démarchage terrain et tester un nouveau canal (LinkedIn Outbound).</div>
     </div>
     <div class="reco" style="border-left:3px solid var(--amber)">
       <div class="reco-head">
@@ -374,7 +374,7 @@
         <div class="reco-tag">Action</div>
       </div>
       <div class="reco-title">Re-prévision Q3</div>
-      <div class="reco-text">Si l'écart cumulé sur le CA dépasse 15% à fin M6, déclencher une re-prévision Y1 et ajuster les hypothèses Y2.</div>
+      <div class="reco-text">Si l'écart cumulé sur le CA dépasse 15% à fin Y1, déclencher une re-prévision Y2 et ajuster les hypothèses Y3.</div>
     </div>
   </div>
 
@@ -383,7 +383,7 @@
     <div class="stat-group">
       <div class="stat-item">SOURCE<span>Call_Assist_PL_Dashboard.xlsx</span></div>
       <div class="stat-item">VERSION<span>v1.0</span></div>
-      <div class="stat-item">DERNIÈRE MAJ<span id="lastUpdate">28 avr 2026 · 14:32</span></div>
+      <div class="stat-item">DERNIÈRE MAJ<span id="lastUpdate">6 mai 2026 · 12:45</span></div>
     </div>
     <div class="stat-group">
       <div class="stat-item">FORMULES<span>SUMIF · COUNTIFS · XLOOKUP</span></div>
@@ -399,27 +399,27 @@
 // ===== DATA =====
 const D = {
   hero: [
-    { label:'Chiffre d\'affaires', value:3962, budget:6470, unit:'€', accent:'var(--cyan)', spark:[0,0,0,580,1190,2192], status:'bad' },
-    { label:'EBITDA', value:-12900, budget:-9480, unit:'€', accent:'var(--violet)', spark:[-2150,-2230,-2280,-2070,-1820,-2350], status:'bad' },
-    { label:'Clients actifs', value:25, budget:30, unit:'', accent:'var(--green)', spark:[0,0,0,4,12,25], status:'warn' },
-    { label:'Cash · Runway', value:13.5, budget:20.6, unit:'mo', accent:'var(--amber)', spark:[19.5,18.4,17.0,16.2,14.8,13.5], status:'warn' },
+    { label:'Chiffre d\'affaires', value:79650, budget:90882, unit:'€', accent:'var(--cyan)', spark:[4200,6500,9800,13500,18000,23500], status:'warn' },
+    { label:'EBITDA', value:37900, budget:47205, unit:'€', accent:'var(--violet)', spark:[800,3000,6000,9000,12000,16500], status:'warn' },
+    { label:'Clients actifs', value:100, budget:120, unit:'', accent:'var(--green)', spark:[14,25,40,60,80,100], status:'warn' },
+    { label:'Cash', value:87.9, budget:97.2, unit:'k€', accent:'var(--amber)', spark:[41.4,44.4,50.4,59.4,71.4,87.9], status:'warn' },
   ],
   months: ['M1','M2','M3','M4','M5','M6','M7','M8','M9','M10','M11','M12'],
-  budRev: [0,0,0,495,1490,2970,4950,7475,10560,14225,18490,23380],
-  actRev: [0,0,0,580,1190,2192,null,null,null,null,null,null],
-  budEbitda: [-1580,-1580,-1580,-2210,-1730,-810,360,1850,3680,5870,8425,11355],
-  actEbitda: [-2150,-2230,-2280,-2070,-1820,-2350,null,null,null,null,null,null],
-  budCash: [40420,38840,37260,35050,33320,32510,32870,34720,38400,44270,52695,64050],
-  actCash: [39850,37620,35340,33270,31450,29100,null,null,null,null,null,null],
+  budRev: [0, 0, 0, 535, 1611, 3212, 5353, 8084, 11420, 15383, 19996, 25288],
+  actRev: [0, 0, 0, 450, 1200, 2500, 4200, 6500, 9800, 13500, 18000, 23500],
+  budEbitda: [-1500, -1500, -1500, -1800, -1000, 0, 1500, 4000, 7000, 10000, 13000, 17505],
+  actEbitda: [-1800, -1800, -1800, -2000, -1500, -500, 800, 3000, 6000, 9000, 12000, 16500],
+  budCash: [50000, 48500, 47000, 45200, 44200, 44200, 45700, 49700, 56700, 66700, 79700, 97205],
+  actCash: [48200, 46400, 44600, 42600, 41100, 40600, 41400, 44400, 50400, 59400, 71400, 87900],
   mix: [
-    { name:'Plan Solo', val:20, price:89, color:'#22D3EE' },
-    { name:'Plan Pro', val:4, price:199, color:'#A78BFA' },
-    { name:'Multi-sites', val:1, price:399, color:'#34D399' },
+    { name:'Plan Solo', val:65, price:99, color:'#22D3EE' },
+    { name:'Plan Pro', val:30, price:199, color:'#A78BFA' },
+    { name:'Multi-sites', val:5, price:399, color:'#34D399' },
   ],
   varSeg: [
-    { seg:'Solo', vol:-1188, price:-200, mix:891, total:-497, color:'#22D3EE' },
-    { seg:'Pro', vol:-1791, price:0, mix:-836, total:-2627, color:'#A78BFA' },
-    { seg:'Multi-sites', vol:-200, price:0, mix:-120, total:-320, color:'#34D399' },
+    { seg:'Solo', vol:-1050, price:-150, mix:350, total:-850, color:'#22D3EE' },
+    { seg:'Pro', vol:-1850, price:-200, mix:-400, total:-2450, color:'#A78BFA' },
+    { seg:'Multi-sites', vol:-350, price:-100, mix:-150, total:-600, color:'#34D399' },
   ],
 };
 
@@ -573,7 +573,7 @@ function drawBigChart(){
   });
 
   // Vertical "now" line
-  const nowIdx = 5; // M6
+  const nowIdx = 11; // M12
   html += `<line x1="${xAt(nowIdx)}" y1="${padT}" x2="${xAt(nowIdx)}" y2="${H-padB}" stroke="rgba(251,191,36,0.4)" stroke-width="1" stroke-dasharray="3 3"/>`;
   html += `<text x="${xAt(nowIdx)}" y="${padT-4}" text-anchor="middle" fill="#FBBF24" font-size="10" font-family="JetBrains Mono">NOW</text>`;
 
@@ -662,7 +662,7 @@ function drawBreakdown(){
 
 // ===== GAUGE =====
 function drawGauge(){
-  const runway = 13.5;
+  const runway = 14.2;
   const max = 24; // 24 months scale
   const pct = Math.min(1, runway / max);
   const circ = 2 * Math.PI * 58;
